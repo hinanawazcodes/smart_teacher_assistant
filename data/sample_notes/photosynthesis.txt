@@ -1,0 +1,41 @@
+Chapter 4: Photosynthesis
+
+What is photosynthesis?
+Photosynthesis is the process by which green plants make their own food using sunlight. It takes place mainly in the leaves, inside tiny structures called chloroplasts. Chloroplasts contain a green pigment called chlorophyll, which absorbs light energy.
+
+The word equation
+Carbon dioxide + Water --(sunlight, chlorophyll)--> Glucose + Oxygen
+
+The chemical equation
+6CO2 + 6H2O --> C6H12O6 + 6O2
+
+Raw materials
+1. Carbon dioxide enters the leaf from the air through small pores called stomata.
+2. Water is absorbed from the soil by the roots and travels up to the leaves through the xylem.
+3. Sunlight provides the energy needed for the reaction.
+
+Products
+1. Glucose is the food made by the plant. It is used for energy (respiration), turned into starch for storage, or used to make cellulose for cell walls.
+2. Oxygen is released into the air through the stomata as a by-product. Animals and humans need this oxygen to breathe.
+
+Two stages of photosynthesis
+1. Light-dependent reactions happen in the thylakoid membranes. Light energy splits water molecules, releasing oxygen and producing energy carriers (ATP and NADPH).
+2. Light-independent reactions (the Calvin cycle) happen in the stroma. The energy carriers are used to turn carbon dioxide into glucose.
+
+Factors affecting the rate of photosynthesis
+1. Light intensity: more light increases the rate, until another factor becomes limiting.
+2. Carbon dioxide concentration: more CO2 increases the rate, up to a limit.
+3. Temperature: enzymes work best at an optimum temperature (around 25-35 degrees Celsius for many plants). Very high temperatures damage the enzymes.
+4. Water availability: shortage of water closes the stomata, which reduces CO2 intake.
+
+Why is photosynthesis important?
+- It is the source of almost all food on Earth, because animals eat plants or other animals that eat plants.
+- It produces the oxygen in our atmosphere.
+- It removes carbon dioxide from the air, which helps control global warming.
+
+Experiment: testing a leaf for starch
+1. Boil the leaf in water for one minute to kill it and soften it.
+2. Place it in warm ethanol to remove the chlorophyll (the leaf turns white).
+3. Rinse it in warm water.
+4. Add iodine solution. If starch is present, the leaf turns blue-black.
+A leaf kept in darkness for 48 hours will not turn blue-black, which shows that light is needed for photosynthesis.

@@ -1,0 +1,25 @@
+# Streamlit settings: the colour theme of the whole app lives here.
+
+[logger]
+# The embedding library (transformers) prints long, harmless warnings.
+# This shows only real errors.
+level = "error"
+
+[client]
+toolbarMode = "auto"
+
+[theme]
+base = "light"
+primaryColor = "#4F46E5"
+backgroundColor = "#F5F7FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+borderColor = "#E2E8F0"
+font = "sans-serif"
+baseRadius = "0.75rem"
+
+[theme.sidebar]
+backgroundColor = "#0F172A"
+secondaryBackgroundColor = "#1E293B"
+textColor = "#E2E8F0"
+borderColor = "#1E293B"

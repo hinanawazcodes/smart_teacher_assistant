@@ -1,0 +1,20 @@
+# Secrets: never upload these
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# The teacher's own data is created when the app runs
+data/school.db
+data/notes/
+data/vector_store/
+logs/
+
+# Editor / system files
+.vscode/
+.idea/
+.DS_Store
